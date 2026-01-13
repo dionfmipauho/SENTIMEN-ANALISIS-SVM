@@ -1,53 +1,65 @@
-<!DOCTYPE html>
-<html>
-<h1 align="center">Analisis Sentimen Persepsi Publik Tentang program Merdeka Belajar Kampus Merdeka Di Twitter Menggunakan Support Vector Machine (SVM) </h1>
-  <h3 align="center">Oleh :</h3>
-  <h3 align="center">Dion Andrawan Ardan</h3>
-  <br></html>
-<body>
-  <h2></h2>
-<div class="container">
-  <table>
-    <tr>
-      <td><h3>Pembimbing </h3></td>
-      <td><h3>Pembimbing </h3></td>
-    </tr>
-    <tr>
-      <td><h3>1. Dr. Mukhsar, S.Si., M.Si</h3></td>
-      <td><h3>2. Dr. Gusti Ngurah Adhi Wibawa, S.Si., M.Si</h3></td>
-    </tr>
-  </table>
-</div>
-<br></body>
-  <p></p>
-<h3 align="left">Bahasa Program:</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-<body>
-<h3 align="left">Prosedur Penelitian:</h3>
-<p></p>
-☑️ Crawling Data
-☑️ Preprocessing Data
-☑️ Filtering Data
-<p></p>
-☑️ Pelabelan Data
-☑️ Visualisasi Data
-☑️ Pembagian Data training dan testing
-<p></p>
-☑️ Pembobotan  Kata
-☑️ Model Support Vector Machine (SVM)
-<p></p>
-<p></p>
-<br></body>
-<h3 align="left">Sentimen Positif:</h3>
+# 📊 Analisis Sentimen: Persepsi Publik Terhadap Program MBKM di Twitter
 
-![alt text](https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output.png?raw=true)
-<p></p>
-<h3 align="left">Sentimen Negatif:</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Machine_Learning-SVM-orange?style=for-the-badge" alt="SVM" />
+  <img src="https://img.shields.io/badge/NLP-Natural_Language_Processing-blue?style=for-the-badge" alt="NLP" />
+</p>
 
-![alt text](https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output1.png?raw=true)
-<p></p>
-<p></p>
+---
 
-<h3 align="left">Training Score Vs Cross Validation Score :</h3>
+## 📝 Deskripsi Proyek
+Proyek ini bertujuan untuk menganalisis persepsi publik di platform Twitter mengenai program **Merdeka Belajar Kampus Merdeka (MBKM)**. Dengan menggunakan algoritma **Support Vector Machine (SVM)**, data diklasifikasikan ke dalam sentimen positif dan negatif untuk memahami respon masyarakat secara mendalam.
 
-![alt text](https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output2.png?raw=true)
+**Disusun Oleh:** **Dion Andrawan Ardan**
+
+---
+
+## 👨‍🏫 Tim Pembimbing
+| Pembimbing 1 | Pembimbing 2 |
+| :--- | :--- |
+| **Dr. Mukhsar, S.Si., M.Si** | **Dr. Gusti Ngurah Adhi Wibawa, S.Si., M.Si** |
+
+---
+
+## 🛠️ Alur Penelitian
+Penelitian ini dilakukan melalui beberapa tahapan sistematis untuk memastikan akurasi model:
+
+- [x] **Crawling Data:** Pengambilan data dari Twitter API.
+- [x] **Preprocessing:** Pembersihan data (Cleaning, Case Folding, Tokenizing).
+- [x] **Filtering:** Seleksi data relevan.
+- [x] **Pelabelan:** Pemberian label sentimen pada dataset.
+- [x] **Visualisasi:** Pembuatan WordCloud untuk melihat kata kunci dominan.
+- [x] **Data Splitting:** Pembagian data menjadi *Training* dan *Testing*.
+- [x] **TF-IDF:** Pembobotan kata untuk ekstraksi fitur.
+- [x] **SVM Modeling:** Implementasi algoritma Support Vector Machine.
+
+---
+
+## 📈 Hasil Analisis & Visualisasi
+
+### ☁️ WordCloud Sentimen
+Visualisasi kata-kata yang paling sering muncul berdasarkan kategori sentimen:
+
+| **Sentimen Positif** | **Sentimen Negatif** |
+| :---: | :---: |
+| ![Positif](https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output.png?raw=true) | ![Negatif](https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output1.png?raw=true) |
+
+### 📊 Evaluasi Model
+Berikut adalah grafik perbandingan antara **Training Score** dan **Cross Validation Score** untuk mengukur performa model SVM yang dikembangkan:
+
+<p align="center">
+  <img src="https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output2.png?raw=true" width="80%" alt="Evaluation Score" />
+</p>
+
+---
+
+## 🚀 Teknologi yang Digunakan
+* **Bahasa:** Python
+* **Library:** Scikit-Learn, NLTK, Pandas, Matplotlib, Sastrawi.
+* **Platform:** Twitter (X) Data Source.
+
+---
+<p align="center">
+  © 2024 Dion Andrawan Ardan - Analisis Sentimen MBKM
+</p>
