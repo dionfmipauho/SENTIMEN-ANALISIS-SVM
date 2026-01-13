@@ -1,53 +1,91 @@
-<!DOCTYPE html>
-<html>
-<h1 align="center">Analisis Sentimen Persepsi Publik Tentang program Merdeka Belajar Kampus Merdeka Di Twitter Menggunakan Support Vector Machine (SVM) </h1>
-  <h3 align="center">Oleh :</h3>
-  <h3 align="center">Dion Andrawan Ardan</h3>
-  <br></html>
-<body>
-  <h2></h2>
-<div class="container">
-  <table>
-    <tr>
-      <td><h3>Pembimbing </h3></td>
-      <td><h3>Pembimbing </h3></td>
-    </tr>
-    <tr>
-      <td><h3>1. Dr. Mukhsar, S.Si., M.Si</h3></td>
-      <td><h3>2. Dr. Gusti Ngurah Adhi Wibawa, S.Si., M.Si</h3></td>
-    </tr>
-  </table>
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/render?type=waving&color=auto&height=250&section=header&text=Sentiment%20Analysis%20MBKM&fontSize=50&animation=fadeIn" width="100%" />
+
+  # 📊 Analisis Sentimen Persepsi Publik: Program MBKM
+  **Studi Kasus: Twitter (X) menggunakan Algoritma Support Vector Machine (SVM)**
+
+  <p align="center">
+    <a href="#-deskripsi-proyek">Deskripsi</a> •
+    <a href="#-alur-penelitian">Alur</a> •
+    <a href="#-hasil-visualisasi">Visualisasi</a> •
+    <a href="#-teknologi">Teknologi</a>
+  </p>
+
+  [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
+  [![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 </div>
-<br></body>
-  <p></p>
-<h3 align="left">Bahasa Program:</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-<body>
-<h3 align="left">Prosedur Penelitian:</h3>
-<p></p>
-☑️ Crawling Data
-☑️ Preprocessing Data
-☑️ Filtering Data
-<p></p>
-☑️ Pelabelan Data
-☑️ Visualisasi Data
-☑️ Pembagian Data training dan testing
-<p></p>
-☑️ Pembobotan  Kata
-☑️ Model Support Vector Machine (SVM)
-<p></p>
-<p></p>
-<br></body>
-<h3 align="left">Sentimen Positif:</h3>
 
-![alt text](https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output.png?raw=true)
-<p></p>
-<h3 align="left">Sentimen Negatif:</h3>
+---
 
-![alt text](https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output1.png?raw=true)
-<p></p>
-<p></p>
+## 📝 Deskripsi Proyek
+Proyek ini melakukan analisis sentimen terhadap opini masyarakat mengenai kebijakan **Merdeka Belajar Kampus Merdeka (MBKM)**. Data diambil dari Twitter dan diklasifikasikan menggunakan **SVM** untuk mendapatkan tingkat akurasi yang optimal dalam membedakan opini positif dan negatif.
 
-<h3 align="left">Training Score Vs Cross Validation Score :</h3>
+> **Penulis:** [Dion Andrawan Ardan](https://github.com/dionfmipauho)  
+> **Pembimbing 1 :** Dr. Mukhsar, S.Si., M.Si  
+> **Pembimbing 2 :** Dr. Gusti Ngurah Adhi Wibawa, S.Si., M.Si
 
-![alt text](https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output2.png?raw=true)
+---
+
+## ⚙️ Alur Penelitian
+Prosedur pengolahan data dirancang secara sistematis untuk menjamin validitas hasil:
+
+| Tahap | Aktivitas | Deskripsi |
+| :-- | :-- | :-- |
+| 01 | **Data Acquisition** | Crawling data Twitter menggunakan API |
+| 02 | **Preprocessing** | Cleaning, Filtering, & Stopword Removal |
+| 03 | **Labeling** | Pelabelan data (Positif & Negatif) |
+| 04 | **Feature Engineering** | Pembobotan kata menggunakan TF-IDF |
+| 05 | **Classification** | Pemodelan menggunakan Kernel SVM |
+
+---
+
+## 📈 Hasil Visualisasi
+
+### ☁️ Analisis Kata (WordCloud)
+Visualisasi kata yang paling sering muncul untuk masing-masing sentimen:
+
+<table border="0">
+ <tr>
+    <td><b align="center">Sentimen Positif</b></td>
+    <td><b align="center">Sentimen Negatif</b></td>
+ </tr>
+ <tr>
+    <td><img src="https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output.png?raw=true" width="400"></td>
+    <td><img src="https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output1.png?raw=true" width="400"></td>
+ </tr>
+</table>
+
+### 📊 Performa Model
+Evaluasi model menunjukkan stabilitas antara *Training* dan *Cross-Validation*:
+
+<p align="center">
+  <img src="https://github.com/dionfmipauho/SENTIMEN-ANALISIS-SVM/blob/main/DATA%20SET/Public/output2.png?raw=true" width="700" alt="Evaluation Plot" />
+</p>
+
+---
+
+## 🛠️ Teknologi & Library
+Kumpulan *tools* yang digunakan dalam pengembangan aplikasi:
+
+* **Core:** `Python 3.x`
+* **Data Science:** `Pandas`, `NumPy`
+* **Machine Learning:** `Scikit-learn`
+* **NLP:** `NLTK`, `Sastrawi` (Indonesian Stemmer)
+* **Visualisasi:** `Matplotlib`, `Seaborn`, `WordCloud`
+
+---
+
+## 📧 Kontak & Kontribusi
+Jika Anda memiliki pertanyaan atau ingin berkolaborasi, silakan hubungi saya:
+
+<p align="left">
+<a href="https://github.com/dionfmipauho"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:emailanda@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
+<div align="center">
+  <sub>Dibuat oleh Dion Andrawan Ardan</sub>
+</div>
